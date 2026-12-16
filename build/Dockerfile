@@ -1,4 +1,4 @@
-FROM debian:bullseye-slim
+FROM ruby:3.4-slim-trixie
 
 EXPOSE 8080/tcp
 
@@ -7,10 +7,10 @@ WORKDIR /opt/applepaymerchant/
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
-        ruby bundler ruby-dev make gcc libc6-dev libssl-dev && \
+        make gcc libc6-dev libssl-dev && \
     bundle install && \
     apt-get --purge remove -y \
-        ruby-dev make gcc libc6-dev libssl-dev && \
+        make gcc libc6-dev libssl-dev && \
     apt-get --purge autoremove -y && \
     # perl-base is essential, hence --allow-remove-essential; nothing in this
     # image needs perl at runtime.
