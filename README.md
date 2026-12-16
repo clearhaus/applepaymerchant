@@ -53,7 +53,7 @@ valid SSL certificate, to this container. By default port 8080 is used.
      container.
 
      ```bash
-     docker run -ti --rm -v "$PWD:/opt/applepaymerchant" -p 8080:8080 ruby:2.3 bash
+     docker run -ti --rm -v "$PWD:/opt/applepaymerchant" -p 8080:8080 ruby:3.4-trixie bash
      ```
 
      You need to install dependencies using `bundle install`.
