@@ -3,3 +3,4 @@ merchant_identity.key
 payment_processing.pem
 payment_processing.key
 config.json
+Gemfile.lock
